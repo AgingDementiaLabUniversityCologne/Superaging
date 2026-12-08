@@ -1,11 +1,11 @@
 # Superaging
 Title of manuscript "Superagers resist an age-related anteroposterior shift in intrinsic connectivity"
 
-Overview
+**Overview**
 
 This repository contains the MATLAB code blocks used for the machine learning analysis described in the corresponding manuscript. The analysis aims to assess the potential of ROI-based degree centrality (DC) measures to distinguish superagers from typical older adults and to identify a characteristic topographical pattern of DC differences between groups.
 
-Methodology
+**Methodology**
 
 The machine learning pipeline comprises:
 
@@ -21,26 +21,26 @@ Performance evaluation: Accuracy, ROC-AUC, sensitivity and specificity.
 
 All feature selection and model optimization steps are restricted to the respective training data to prevent information leakage from the outer test sets.
 
-Software Requirements
+**Software Requirements**
 
 MATLAB R2020b
 
 Statistics and Machine Learning Toolbox
 
-Input Data
+**Input Data**
 
 The analysis requires a subject-by-ROI matrix containing average DC values, corresponding categorical group labels, ROI names and class definitions.
 
-Output
+**Output**
 
 The code records classification performance and selected ROIs across all 100 repetitions and saves the trained model and optimized hyperparameters from the final repetition.
 
-Reproducibility
+**Reproducibility**
 
 The repository provides the core machine learning code blocks. Neuroimaging preprocessing, DC computation and input data preparation are not included. Results may vary between runs due to randomized data partitioning.
 
-Citation
+**Citation**
 
 If you use or adapt this code, please cite the corresponding manuscript.
 
-Full reference and DOI will be added upon publication.
+**Full reference and DOI will be added upon publication.**
